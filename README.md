@@ -1,4 +1,4 @@
-# AI-Powered Cyber Attack Detection System
+# AI-Powered Cyber Attack Detection & Network Intelligence System
 
 ## Project Overview
 This project uses machine learning to classify network traffic as **Normal** or **Attack** using the UNSW-NB15 dataset.
